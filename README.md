@@ -1,0 +1,28 @@
+# liberal_arts_modeling
+
+UMTPシン・モデリング宣言シンポジウム（2026/07/10）パネル「リベラルアーツとしてのモデリング」
+ポジショントーク（15分）用スライド。
+
+## スライド
+
+- [GitHub Pages](https://champierre.github.io/liberal_arts_modeling/slides.html)
+
+## ビルド
+
+```sh
+npx --yes @marp-team/marp-cli --no-stdin slides.md --html -o slides.html
+```
+
+## 構成
+
+- `slides.md` — Marp形式のスライドソース（全14枚）
+- `images/` — スライド内で使用する画像（ict-training / kakushin-a から流用）
+- `notes/research.md` — イベント概要・パネル構成・feedback.mdの要点・構成方針の調査メモ
+- `notes/asset-map.md` — 使用画像アセットの出典一覧
+- `feedback.md` — 事前にもらったアドバイス（Lifelong Kindergarten思想の紹介、モノづくり事例重視）
+
+## スライドの主旨
+
+「つくる」という行為（ティンカリング）は身体を通じたモデリングである、という主張を、
+Lifelong Kindergarten思想とつくまなラボでの実践事例（試行錯誤・素材との対話・抽象と具体の往復）
+を通じて展開する。
