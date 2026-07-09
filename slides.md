@@ -53,7 +53,7 @@ UMTPシン・モデリング宣言シンポジウム
 - 邦訳: 『ライフロング・キンダーガーテン — 創造的思考力を育む4つの原則』
 
 </div>
-<img src="images/lifelong-kindergarten-cover.jpg" style="width:180px;">
+<img src="images/lifelong-kindergarten-cover.jpg" style="width:180px; border:1px solid #ccc; box-shadow:0 2px 6px rgba(0,0,0,0.15);">
 </div>
 
 <!-- Scratchは、MITメディアラボのLifelong Kindergartenというグループが開発しました。このグループ名自体がとても示唆的です。「生涯続く幼稚園」という意味で、幼稚園で子どもたちが積み木やお絵かき、ごっこ遊びを通して自然に身につけていた創造的な学び方を、大人になっても、デジタル時代になっても、取り戻したいという思想が込められています。この思想は、Scratchの生みの親であるミッチェル・レズニックが書いた『ライフロング・キンダーガーテン』という本にまとめられています。 -->
@@ -112,7 +112,7 @@ section { font-size: 26px; }
 - つくまなラボ の「つくって学ぶ」は、この2つの系譜の合流点
 
 </div>
-<img src="images/making-learning-cover.jpg" style="width:180px;">
+<img src="images/making-learning-cover.jpg" style="width:180px; border:1px solid #ccc; box-shadow:0 2px 6px rgba(0,0,0,0.15);">
 </div>
 
 <!-- つくまなラボを形づくっているのは、Lifelong Kindergartenだけではありません。もう一つ、メイカームーブメントと呼ばれる思想の系譜があります。『作ることで学ぶ — Makerを育てる新しい教育のメソッド』という本があり、副題にあるMaking、Tinkering、Engineering、つまりものをつくること、いじり回すこと、工学的に組み立てることを、もう一度教室に取り戻そうという考え方です。つくまなラボの「つくって学ぶ」というコンセプトは、Scratchを生んだLifelong Kindergartenの系譜と、3Dプリンターやレーザーカッターを使うメイカームーブメントの系譜、この2つが合流したところに成り立っていると考えています。 -->
