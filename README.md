@@ -15,8 +15,8 @@ npx --yes @marp-team/marp-cli --no-stdin slides.md --html -o slides.html
 
 ## 構成
 
-- `slides.md` — Marp形式のスライドソース（全14枚）
-- `images/` — スライド内で使用する画像（ict-training / kakushin-a から流用）
+- `slides.md` — Marp形式のスライドソース（全15枚）
+- `images/` — スライド内で使用する画像（ict-training / kakushin-a / tukumanalab の各リポジトリ・PR TIMES記事から流用）
 - `notes/research.md` — イベント概要・パネル構成・feedback.mdの要点・構成方針の調査メモ
 - `notes/asset-map.md` — 使用画像アセットの出典一覧
 - `feedback.md` — 事前にもらったアドバイス（Lifelong Kindergarten思想の紹介、モノづくり事例重視）
