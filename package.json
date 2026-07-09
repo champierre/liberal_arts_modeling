@@ -1,0 +1,15 @@
+{
+  "name": "liberal_arts_modeling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UMTPシン・モデリング宣言シンポジウム パネル「AI時代のリベラルアーツとしてのモデリング」ポジショントーク用スライド",
+  "scripts": {
+    "start": "marp --server . --html",
+    "preview": "marp --preview slides.md --html",
+    "watch": "marp --watch slides.md --html -o slides.html",
+    "build": "marp --no-stdin slides.md --html -o slides.html"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.2.3"
+  }
+}

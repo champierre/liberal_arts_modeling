@@ -7,10 +7,14 @@ UMTPシン・モデリング宣言シンポジウム（2026/07/10）パネル「
 
 - [GitHub Pages](https://champierre.github.io/liberal_arts_modeling/slides.html)
 
-## ビルド
+## 開発・ビルド
 
 ```sh
-npx --yes @marp-team/marp-cli --no-stdin slides.md --html -o slides.html
+npm install        # 初回のみ
+
+npm start          # プレビューサーバー起動（http://localhost:8080/、PORT 変更可）
+npm run watch      # slides.md を監視して slides.html を自動ビルド
+npm run build      # slides.html を単発ビルド
 ```
 
 ## 構成

@@ -72,38 +72,38 @@ section { font-size: 24px; }
 想像する → つくる → 遊ぶ → 共有する → 振り返る → また想像する…と**ぐるぐる回る**
 
 <div style="display:flex; justify-content:center;">
-<svg width="480" height="330" viewBox="0 0 480 330">
-<path class="arc" d="M 280,48 A 130,130 0 0 1 364,130"/>
-<path class="arc" d="M 364,178 A 130,130 0 0 1 300,269"/>
-<path class="arc" d="M 258,286 A 130,130 0 0 1 180,265"/>
-<path class="arc" d="M 116,178 A 130,130 0 0 1 116,130"/>
-<path class="arc" d="M 164,65 A 130,130 0 0 1 218,48"/>
+<svg width="440" height="348" viewBox="0 0 480 380">
+<path class="arc" d="M 286,63 A 135,135 0 0 1 346,107"/>
+<path class="arc" d="M 375,195 A 135,135 0 0 1 352,265"/>
+<path class="arc" d="M 277,320 A 135,135 0 0 1 203,320"/>
+<path class="arc" d="M 128,265 A 135,135 0 0 1 105,195"/>
+<path class="arc" d="M 134,107 A 135,135 0 0 1 194,63"/>
 
-<polygon class="arrow" points="0,-6 7,0 0,6" transform="translate(316,65) rotate(36)"/>
-<polygon class="arrow" points="0,-6 7,0 0,6" transform="translate(364,210) rotate(108)"/>
-<polygon class="arrow" points="0,-6 7,0 0,6" transform="translate(240,300) rotate(180)"/>
-<polygon class="arrow" points="0,-6 7,0 0,6" transform="translate(116,210) rotate(252)"/>
-<polygon class="arrow" points="0,-6 7,0 0,6" transform="translate(164,65) rotate(324)"/>
+<polygon class="arrow" points="0,-7 9,0 0,7" transform="translate(319,81) rotate(36)"/>
+<polygon class="arrow" points="0,-7 9,0 0,7" transform="translate(368,232) rotate(108)"/>
+<polygon class="arrow" points="0,-7 9,0 0,7" transform="translate(240,325) rotate(180)"/>
+<polygon class="arrow" points="0,-7 9,0 0,7" transform="translate(112,232) rotate(252)"/>
+<polygon class="arrow" points="0,-7 9,0 0,7" transform="translate(161,81) rotate(324)"/>
 
-<circle class="node" cx="240" cy="40" r="48"/>
-<text class="label" x="240" y="36">想像する</text>
-<text class="label" x="240" y="52">Imagine</text>
+<circle class="node" cx="240" cy="55" r="48"/>
+<text class="label" x="240" y="51">想像する</text>
+<text class="label" x="240" y="67">Imagine</text>
 
-<circle class="node" cx="364" cy="130" r="48"/>
-<text class="label" x="364" y="126">つくる</text>
-<text class="label" x="364" y="142">Create</text>
+<circle class="node" cx="368" cy="148" r="48"/>
+<text class="label" x="368" y="144">つくる</text>
+<text class="label" x="368" y="160">Create</text>
 
-<circle class="node" cx="316" cy="275" r="48"/>
-<text class="label" x="316" y="271">遊ぶ</text>
-<text class="label" x="316" y="287">Play</text>
+<circle class="node" cx="319" cy="299" r="48"/>
+<text class="label" x="319" y="295">遊ぶ</text>
+<text class="label" x="319" y="311">Play</text>
 
-<circle class="node" cx="164" cy="275" r="48"/>
-<text class="label" x="164" y="271">共有する</text>
-<text class="label" x="164" y="287">Share</text>
+<circle class="node" cx="161" cy="299" r="48"/>
+<text class="label" x="161" y="295">共有する</text>
+<text class="label" x="161" y="311">Share</text>
 
-<circle class="node" cx="116" cy="130" r="48"/>
-<text class="label" x="116" y="126">振り返る</text>
-<text class="label" x="116" y="142">Reflect</text>
+<circle class="node" cx="112" cy="148" r="48"/>
+<text class="label" x="112" y="144">振り返る</text>
+<text class="label" x="112" y="160">Reflect</text>
 </svg>
 </div>
 
