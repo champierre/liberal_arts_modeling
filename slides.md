@@ -175,7 +175,7 @@ https://github.com/tukumanalab/pref-puzzle
 </div>
 
 <div style="display:flex; justify-content:center;">
-<video width="380" controls>
+<video height="260" controls>
 <source src="images/cuckoo-clock-real.mp4" type="video/mp4">
 </video>
 </div>
