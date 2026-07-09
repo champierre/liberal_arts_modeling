@@ -38,6 +38,30 @@ tukumanalabのcuckoo-clockリポジトリは、そのキットのオルゴール
   - 注意: ローカルの `--images png` 静止画変換ではiframe内が白紙になる（サンドボックス内でネットワークアクセス不可のため）。
     実際のブラウザ表示（GitHub Pages上）では正常に動画が表示されるはずなので、白紙化は変換時の制約であり不具合ではない
 
+## パネル名の訂正・AI要素の追加（2026-07-09 四次対応）
+- パネル名の正式表記は「**AI時代の**リベラルアーツとしてのモデリング」（UMTP公式サイト掲載文言とは異なるが、
+  石原さんからの直接情報を優先。タイトルスライド・README・index.htmlのタイトルをすべて修正済み）
+- 都道府県パズル（pref-puzzle）・鳩時計カムジェネレーター（cuckoo-clock）とも、**実装はAIエージェント（Claude Code）の支援**で行われたことが判明
+  - pref-puzzleのgit log: `Move AI agent prompt to PROMPT.md` などAI駆動開発の痕跡あり。README「STL生成ロジック」に複雑なアルゴリズム（DEM処理・Union-Find等）の詳細記載あり
+  - cuckoo-clockのリポジトリには `.claude/` ディレクトリと `CLAUDE.md` が存在 → Claude Codeで開発された明確な証拠
+  - 鳩時計ツールは「完全にClaude Codeに書かせた」とのことなので、スライドでは「構想・指示は人間、実装はAI」という分担を明示
+- 新規スライド「AIは、『つくる』の何を変えたか」を事例4の動画スライドの後に追加
+  - 主張: AIが担うのは実装（Creative Learning Spiralの「つくる」部分）の摩擦を減らすことまで。構想・検証は依然として人間の役割
+  - 「小さな結論」「AI時代のリベラルアーツとしてのモデリング」「まとめ」の各スライドにもAI時代の文脈を反映済み
+
+## 実物写真・動画への差し替え、書影追加（2026-07-09 五次対応）
+- 事例4の鳩時計画像を、PR TIMES商品写真から**石原さん提供の実物写真**（`images/cuckoo-clock-real.jpg`、自作の白いフレーズカムを組み込んだ実機）に差し替え
+  - 元ファイルは `images/IMG_0868.jpg`（写真）・`images/IMG_0943.MOV`（動画、16.8秒 1920x1080 HEVC）としてラボから提供された
+  - `cuckoo-clock-photo.jpg`（PR TIMES商品写真）は不使用になったため削除
+- 鳴き声デモ動画をYouTube埋め込みから**ローカルmp4直埋め込み**に変更
+  - `ffmpeg`で HEVC → H.264/AAC に変換（ブラウザ互換性のため）、`images/cuckoo-clock-real.mp4`（3.6MB）として保存
+  - `<video width="640" controls><source src="images/cuckoo-clock-real.mp4" type="video/mp4"></video>` で埋め込み
+  - 元の `IMG_0943.MOV` は変換後に削除済み
+- Lifelong Kindergarten書影・「作ることで学ぶ」書影を追加
+  - `images/lifelong-kindergarten-cover.jpg` ← Amazon商品画像（ISBN 9784822255558、日経BPマーケティング）
+  - `images/making-learning-cover.jpg` ← オライリー・ジャパン公式サイト https://www.oreilly.co.jp/books/9784873117201/ （ISBN 978-4-87311-720-1）
+  - 新規スライド「つくまなラボを支えるもう一つの思想」を追加し、メイカームーブメント（Making, Tinkering, and Engineering）の系譜をLifelong Kindergartenと並置。以降「まとめ」等の言及も両思想を並記するよう統一
+
 ## 未確認・要石原さんへの確認事項
 - 刺繍ミシンでの具体的な制作事例（アクスタ以外に「ティンカリング」を象徴するような試行錯誤エピソードがあれば）
 - CoderDojoでの具体的な「モデリング的」エピソード（子どもが試行錯誤しながら作品を作った例）があると、モデリング論への接続が強くなる
