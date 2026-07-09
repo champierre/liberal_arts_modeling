@@ -15,7 +15,7 @@ npx --yes @marp-team/marp-cli --no-stdin slides.md --html -o slides.html
 
 ## 構成
 
-- `slides.md` — Marp形式のスライドソース（全18枚）
+- `slides.md` — Marp形式のスライドソース（全15枚）
 - `images/` — スライド内で使用する画像・動画（ict-training / kakushin-a / tukumanalab の各リポジトリ、書影、ラボ提供の実物写真・動画など）
 - `notes/research.md` — イベント概要・パネル構成・feedback.mdの要点・構成方針の調査メモ
 - `notes/asset-map.md` — 使用画像アセットの出典一覧
